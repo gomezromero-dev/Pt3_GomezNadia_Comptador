@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <!-- Título de la aplicación -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Contador del Ciclo de Vida"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Selector de Idiomas (RadioGroup Horizontal) -->
+    <RadioGroup
+        android:id="@+id/rgIdiomes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo">
+
+        <RadioButton
+            android:id="@+id/rbEng"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="English" />
+
+        <RadioButton
+            android:id="@+id/rbEsp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="Español" />
+
+        <RadioButton
+            android:id="@+id/rbCat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Català" />
+    </RadioGroup>
+
+    <!-- Contenedor vertical gris para los textos de los contadores -->
+    <LinearLayout
+        android:id="@+id/linearLayoutCounters"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rgIdiomes">
+
+        <TextView
+            android:id="@+id/tvOnCreate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onCreate() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvOnStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onStart() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvOnRestart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onRestart() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvOnResume"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onResume() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvOnPause"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onPause() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvOnStop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onStop() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvOnDestroy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            android:text="onDestroy() -> se ha ejecutado 0 veces"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
